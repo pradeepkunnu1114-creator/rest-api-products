@@ -1,0 +1,13 @@
+{
+  "name": "rest-api-products",
+  "version": "1.0.0",
+  "description": "REST API for Products resource with CRUD operations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["rest", "api", "crud", "products"],
+  "author": "PRADEEP",
+  "license": "ISC"
+}
